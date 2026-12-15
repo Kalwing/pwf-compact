@@ -22,7 +22,7 @@ plan_ref/                                  gitignored, append-only
 ## Install
 
 ```
-/plugin marketplace add <owner>/pwf-compact
+/plugin marketplace add Kalwing/pwf-compact
 /plugin install pwf-compact@pwf-compact
 ```
 
