@@ -1,0 +1,13 @@
+{
+  "name": "pwf-compact",
+  "description": "Marketplace for the pwf-compact plugin, a companion to planning-with-files.",
+  "owner": { "name": "thomas.dargent" },
+  "plugins": [
+    {
+      "name": "pwf-compact",
+      "source": "./",
+      "description": "Compact planning-with-files files into a verbatim, id-indexed plan_ref/ archive; warn when they grow past a size limit.",
+      "version": "0.1.0"
+    }
+  ]
+}
