@@ -3,8 +3,8 @@
 # Builds throwaway planning files in a temp dir; touches nothing else.
 set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-PC="$ROOT/skills/pwf-compact/scripts/pwf_compact.py"
-HOOK="$ROOT/skills/pwf-compact/scripts/size-hook.sh"
+PC="$ROOT/skills/compact-pwf/scripts/pwf_compact.py"
+HOOK="$ROOT/skills/compact-pwf/scripts/size-hook.sh"
 T="$(mktemp -d)"
 trap 'command rm -rf "$T"' EXIT
 FAILS=0

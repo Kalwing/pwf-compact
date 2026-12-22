@@ -1,5 +1,5 @@
 ---
-name: pwf-compact
+name: compact-pwf
 description: Use when planning-with-files files (task_plan.md, findings.md, progress.md) grow too big, when the "[pwf-compact] Planning files over the size limit" hook line appears, when the user asks to compact, condense or archive the pwf/planning files, or when a pwf file cites an id like P12, F07 or S31 that lives in plan_ref/.
 ---
 
@@ -81,7 +81,7 @@ refuses to write if the moved text would differ from the original.
 
 `task_plan.md`, in this order:
 - `## Goal`, `## How to read this file` (one paragraph: closed work is in `plan_ref/` by id; print
-  one with the pwf-compact skill's `show` command, e.g. `show P19`). Write no install path there:
+  one with the compact-pwf skill's `show` command, e.g. `show P19`). Write no install path there:
   it differs between machines.
 - `## Next Step` (the live state) and `## Current phase` (the `### Phase N` in progress, with its
   `**Status:**` line, or "(none)").

@@ -1,6 +1,6 @@
 {
-  "name": "pwf-compact",
-  "version": "0.1.0",
+  "name": "compact-plans",
+  "version": "0.2.0",
   "description": "Keeps planning-with-files (task_plan.md, findings.md, progress.md) short: closed sections move verbatim to a gitignored plan_ref/ archive under permanent ids (P01, F07, S31), the live files keep open work plus one-line pointers. A prompt hook warns when a file passes the size limit.",
   "author": {
     "name": "thomas.dargent"

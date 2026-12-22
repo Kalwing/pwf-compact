@@ -6,7 +6,7 @@
           {
             "type": "command",
             "description": "Warn when a planning-with-files file is over the pwf-compact size limit",
-            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/skills/pwf-compact/scripts/size-hook.sh\" 2>/dev/null || true",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/skills/compact-pwf/scripts/size-hook.sh\" 2>/dev/null || true",
             "timeout": 10
           }
         ]

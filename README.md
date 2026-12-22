@@ -23,19 +23,19 @@ plan_ref/                                  gitignored, append-only
 
 ```
 /plugin marketplace add Kalwing/pwf-compact
-/plugin install pwf-compact@pwf-compact
+/plugin install compact-plans@pwf-compact
 ```
 
 From a local clone: `/plugin marketplace add /path/to/pwf-compact`. Needs `python3` and `sh`.
 
 ## What you get
 
-- **The `pwf-compact` skill.** It tells the agent how to sort live from closed, how to keep open
+- **The `compact-pwf` skill.** It tells the agent how to sort live from closed, how to keep open
   items from getting lost in old sections, and what the compacted files look like. Claude uses it
   when the hook warns, when you ask to compact the planning files, or when a file cites an id.
 - **A size hook** (UserPromptSubmit): silent until one of the three files is over
   `PWF_COMPACT_LIMIT_KB` (default 30). Then it adds one advisory line. It never blocks a prompt.
-- **`skills/pwf-compact/scripts/pwf_compact.py`**, which does all writing to `plan_ref/`:
+- **`skills/compact-pwf/scripts/pwf_compact.py`**, which does all writing to `plan_ref/`:
 
 | Command | Does |
 |---|---|
